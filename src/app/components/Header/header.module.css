@@ -1,0 +1,33 @@
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.container_header {
+    min-width: 1024px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: auto;
+    height: 50px;
+}
+
+.nav_bar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.link {
+   text-decoration: none;
+   text-transform: uppercase;
+   color: #000;
+   font-size: 18px;
+   margin: 0 5px;
+   padding: 5px;
+
+}
