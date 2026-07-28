@@ -2,6 +2,8 @@
     width: 100%;
     display: flex;
     justify-content: center;
+    /* padding: 20px; */
+
 }
 
 .container_header {
@@ -9,6 +11,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 20px;
 }
 
 .logo {
