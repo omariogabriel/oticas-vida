@@ -1,0 +1,35 @@
+.capa {
+    height: 80vh;
+    background-image: url("../../../../public/capa.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1024px;
+    display: flex;
+    align-items: center;
+}
+.container_texto {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.container_texto h1 {
+    font-size: 48px;
+    text-transform: uppercase;
+    line-height: 1.2;
+    color: #fff;
+}
+
+.container_texto span {
+    font-size: 22px;
+    color: #c4c4c4;
+}
