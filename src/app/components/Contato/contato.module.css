@@ -1,0 +1,44 @@
+.contato {
+    width: 100%;
+    background-color: #05031b;
+    padding: 100px 20px;
+    color: #fff;
+    text-align: center
+}
+
+.container {
+    min-width: 1024px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container h1 {
+    margin-bottom: 20px;
+}
+
+.box_container {
+    display: flex;
+    margin-top: 40px;
+    gap: 10px;
+}
+
+.box_contatos, .box_redes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 350px;
+    padding: 20px;
+    border: 1px solid gray;
+}
+
+
+.box_contatos div img, .box_redes div img {
+    width: 18px;
+    height: auto;
+}
+
+.box_contatos div span, .box_redes div span {
+    margin: 0 0 0 10px;
+}
