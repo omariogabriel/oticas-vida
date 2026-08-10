@@ -5,6 +5,7 @@ import Capa from "./components/Capa";
 import Produtos from "./components/Produtos";
 import Sobre from "./components/Sobre";
 import Contato from "./components/Contato";
+import Rodape from "./components/Rodape";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <Produtos />
       <Sobre />
       <Contato />
+      <Rodape />
     </main>
   );
 }
